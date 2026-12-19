@@ -9,8 +9,8 @@ redirect_from:
 
 I am Jun Yang (杨骏), a PhD student in the [Quantitative Biosciences Program at Georgia Tech](https://www.qbios.gatech.edu/). I am interested in theoretical and computational neuroscience (/≧▽≦)/.
 
-I'm advised by [Dr. Hannah Choi](https://hannahchoi.math.gatech.edu/people/about-hannah-choi/). I currently work on two projects: developing a mechanistic model of cell-type-specific novelty responses in mouse V1 and constructing a circuit model of predictive processing during active vibrissal sensing.
+I'm advised by [Dr. Hannah Choi](https://hannahchoi.math.gatech.edu/people/about-hannah-choi/). My current research focuses on visual familiarity detection and predictive processing during active vibrissal sensing.
 
-Before beginning my PhD, I studied at Tsinghua University, where I earned dual Bachelor's degrees in **Mathematics and Physics + Electrical Engineering** [^1]. As an undergraduate, I explored neuroscience through research with [Dr. Yang Tian](https://doloming.github.io/yangtian.github.io/index.html#about) on synchronization and information decomposition, [Dr. Sukbin Lim at NYU Shanghai](https://shanghai.nyu.edu/academics/faculty/directory/sukbin-lim) on continuous attractor models, and [Dr. Mayank Mehta at UCLA](https://mayank.pa.ucla.edu/) on electrophysiological data from the Allen Institute’s Visual Coding – Neuropixels dataset.
+Before beginning my PhD, I studied at Tsinghua University, where I earned dual Bachelor's degrees in **Mathematics and Physics + Electrical Engineering** [^1]. As an undergraduate, I explored neuroscience through research with [Dr. Sukbin Lim at NYU Shanghai](https://shanghai.nyu.edu/academics/faculty/directory/sukbin-lim) on continuous attractor models and [Dr. Mayank Mehta at UCLA](https://mayank.pa.ucla.edu/) on electrophysiological data from the Allen Institute’s Visual Coding – Neuropixels dataset.
 
 [^1]: **Mathematics and Physics** is an imprecise translation of 数理基础科学, of which a better translation is **Foundations of Mathematics and Physics**.
